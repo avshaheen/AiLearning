@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>AiLearning</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Microsoft.Extensions.AI = the standard .NET abstractions for LLMs (IChatClient, IEmbeddingGenerator) -->
+    <PackageReference Include="Microsoft.Extensions.AI" Version="10.11.0" />
+    <!-- Adapter for OpenAI and any OpenAI-compatible server (Ollama, LM Studio, Azure OpenAI, Groq, ...) -->
+    <PackageReference Include="Microsoft.Extensions.AI.OpenAI" Version="10.11.0" />
+  </ItemGroup>
+
+</Project>

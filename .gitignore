@@ -1,0 +1,14 @@
+## .NET / Visual Studio
+[Bb]in/
+[Oo]bj/
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.rsuser
+
+## Local settings / secrets
+*.env
+.env*
+appsettings.Local.json
